@@ -1,0 +1,315 @@
+/* ========================================
+   About Page — tight, no empty space
+   ======================================== */
+
+/* Story */
+.about-story {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-primary);
+}
+
+.about-story__grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.about-story__content h2 {
+  margin-bottom: 20px;
+}
+
+.about-story__content p {
+  font-size: 0.92rem;
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+.about-story__content strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.about-story__highlights {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-story__highlight {
+  display: flex;
+  gap: 14px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+  transition: var(--transition);
+}
+
+.about-story__highlight:first-child {
+  padding-top: 0;
+}
+
+.about-story__highlight:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.about-story__highlight:hover {
+  padding-left: 6px;
+}
+
+.about-story__highlight svg {
+  color: var(--accent);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.about-story__highlight h4 {
+  font-size: 0.92rem;
+  font-weight: 500;
+  margin-bottom: 3px;
+}
+
+.about-story__highlight p {
+  font-size: 0.82rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Team — horizontal layout, no giant photo block */
+.about-team {
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-secondary);
+}
+
+.about-team__layout {
+  display: grid;
+  grid-template-columns: 0.4fr 1fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.about-team__left h2 {
+  margin-top: 0;
+}
+
+.about-team__card {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+.about-team__photo {
+  width: 100px;
+  height: 100px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.about-team__photo span {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--accent);
+}
+
+.about-team__info h3 {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 400;
+  margin-bottom: 2px;
+}
+
+.about-team__role {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--accent);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 16px;
+}
+
+.about-team__info p {
+  font-size: 0.9rem;
+  line-height: 1.75;
+  margin-bottom: 0;
+}
+
+.about-team__links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 20px;
+}
+
+/* Testimonials */
+.about-testimonials {
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border);
+}
+
+.about-testimonials__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.about-testimonials__card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 32px;
+  transition: var(--transition);
+}
+
+.about-testimonials__card:hover {
+  border-color: var(--border-accent);
+}
+
+.about-testimonials__text {
+  font-size: 0.9rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+}
+
+.about-testimonials__author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.about-testimonials__avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-testimonials__avatar span {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.02em;
+}
+
+.about-testimonials__name {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.about-testimonials__position {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* Values */
+.about-values {
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-secondary);
+}
+
+.about-values__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  text-align: center;
+}
+
+.about-values__card {
+  padding: 28px 20px;
+  border-left: 1px solid var(--border);
+  transition: var(--transition);
+}
+
+.about-values__card:first-child {
+  border-left: none;
+}
+
+.about-values__card:hover {
+  background: var(--bg-card);
+}
+
+.about-values__icon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px;
+  color: var(--accent);
+}
+
+.about-values__card h3 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.about-values__card p {
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+  .about-story__grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .about-team__layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .about-testimonials__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-values__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-values__card:nth-child(odd) {
+    border-left: none;
+  }
+
+  .about-values__card:nth-child(n+3) {
+    border-top: 1px solid var(--border);
+  }
+}
+
+@media (max-width: 576px) {
+  .about-team__card {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .about-values__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-values__card {
+    border-left: none !important;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .about-team__links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+}

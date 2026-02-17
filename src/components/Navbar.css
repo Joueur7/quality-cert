@@ -1,0 +1,164 @@
+/* ========================================
+   Navbar — Clause-inspired thin elegant bar
+   ======================================== */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 20px 0;
+  transition: var(--transition);
+  background: transparent;
+}
+
+.navbar--scrolled {
+  background: rgba(20, 10, 14, 0.94);
+  backdrop-filter: blur(16px);
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Brand — Section symbol + name like Clause */
+.navbar__brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar__brand-icon {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  color: var(--text-primary);
+  font-weight: 400;
+}
+
+.navbar__brand-name {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: var(--text-primary);
+  letter-spacing: 0;
+}
+
+.navbar__brand-tm {
+  font-size: 0.55rem;
+  color: var(--text-muted);
+  margin-top: -8px;
+  align-self: flex-start;
+}
+
+/* Links */
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.navbar__link {
+  font-size: 0.82rem;
+  font-weight: 400;
+  color: var(--text-muted);
+  transition: var(--transition);
+  letter-spacing: 0.02em;
+}
+
+.navbar__link:hover,
+.navbar__link--active {
+  color: var(--text-primary);
+}
+
+/* CTA — bordered with arrow line */
+.navbar__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  padding: 10px 20px;
+  transition: var(--transition);
+}
+
+.navbar__cta-line {
+  display: inline-block;
+  width: 28px;
+  height: 1px;
+  background: var(--text-muted);
+  transition: var(--transition);
+}
+
+.navbar__cta:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.navbar__cta:hover .navbar__cta-line {
+  background: var(--accent);
+  width: 36px;
+}
+
+/* Toggle */
+.navbar__toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  cursor: pointer;
+  padding: 4px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .navbar {
+    background: rgba(20, 10, 14, 0.98);
+    padding: 14px 0;
+  }
+
+  .navbar__toggle {
+    display: block;
+  }
+
+  .navbar__cta {
+    display: none;
+  }
+
+  .navbar__links {
+    position: fixed;
+    top: 54px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--bg-primary);
+    flex-direction: column;
+    justify-content: center;
+    gap: 28px;
+    transform: translateX(100%);
+    transition: var(--transition);
+  }
+
+  .navbar__links--open {
+    transform: translateX(0);
+  }
+
+  .navbar__link {
+    font-size: 1.4rem;
+    font-family: var(--font-serif);
+    font-weight: 400;
+    color: var(--text-secondary);
+  }
+
+  .navbar__link--active {
+    color: var(--text-primary);
+  }
+}

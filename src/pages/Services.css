@@ -1,0 +1,280 @@
+/* ========================================
+   Services Page — tight, no empty space
+   ======================================== */
+
+/* Page Hero */
+.page-hero {
+  background: var(--bg-primary);
+  padding: 160px 0 64px;
+}
+
+.page-hero h1 {
+  max-width: 600px;
+}
+
+/* Overview — Asymmetric layout */
+.svc-overview {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-primary);
+}
+
+.svc-overview__layout {
+  display: grid;
+  grid-template-columns: 0.5fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+/* Left sidebar — vertical bordered list */
+.svc-overview__sidebar {
+  border-left: 1px solid var(--border);
+}
+
+.svc-overview__sidebar-item {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--text-dim);
+  padding: 10px 0 10px 24px;
+  transition: var(--transition);
+  cursor: default;
+}
+
+.svc-overview__sidebar-item--active,
+.svc-overview__sidebar-item:hover {
+  color: var(--text-primary);
+}
+
+/* Featured card — replaces the empty image placeholder */
+.svc-overview__featured {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 40px 36px;
+  position: relative;
+  overflow: hidden;
+}
+
+.svc-overview__featured::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent), transparent);
+}
+
+.svc-overview__featured-label {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.svc-overview__featured p {
+  font-size: 0.92rem;
+  line-height: 1.75;
+  margin-bottom: 24px;
+}
+
+/* Certifications grid */
+.svc-certs {
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-secondary);
+}
+
+.svc-certs__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+}
+
+.svc-certs__card {
+  padding: 32px 24px;
+  border-left: 1px solid var(--border);
+  transition: var(--transition);
+}
+
+.svc-certs__card:nth-child(1),
+.svc-certs__card:nth-child(4) {
+  border-left: none;
+  padding-left: 0;
+}
+
+.svc-certs__card:nth-child(n+4) {
+  border-top: 1px solid var(--border);
+  padding-top: 32px;
+  margin-top: 0;
+}
+
+.svc-certs__card:hover {
+  background: var(--bg-card);
+}
+
+.svc-certs__card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.svc-certs__card-header svg {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.svc-certs__card-header h3 {
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.svc-certs__card > p {
+  font-size: 0.85rem;
+  line-height: 1.65;
+  margin-bottom: 14px;
+}
+
+.svc-certs__benefits {
+  margin-bottom: 16px;
+}
+
+.svc-certs__benefits li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.svc-certs__benefits li svg {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.svc-certs__link {
+  font-size: 0.7rem;
+}
+
+/* Growth Services */
+.svc-growth {
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border);
+}
+
+.svc-growth__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+}
+
+.svc-growth__card {
+  padding: 32px 24px;
+  border-left: 1px solid var(--border);
+  transition: var(--transition);
+}
+
+.svc-growth__card:first-child {
+  border-left: none;
+  padding-left: 0;
+}
+
+.svc-growth__card:hover {
+  background: var(--bg-secondary);
+}
+
+.svc-growth__badge {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+
+.svc-growth__card h3 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.svc-growth__card p {
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+.svc-growth__cta {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+  .svc-overview__layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .svc-overview__sidebar {
+    display: flex;
+    gap: 0;
+    border-left: none;
+    border-bottom: 1px solid var(--border);
+    overflow-x: auto;
+    padding-bottom: 12px;
+  }
+
+  .svc-overview__sidebar-item {
+    font-size: 1.1rem;
+    padding: 8px 14px;
+    white-space: nowrap;
+  }
+
+  .svc-certs__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .svc-certs__card:nth-child(even) {
+    border-left: 1px solid var(--border);
+  }
+
+  .svc-certs__card:nth-child(odd) {
+    border-left: none;
+    padding-left: 0;
+  }
+
+  .svc-certs__card:nth-child(n+3) {
+    border-top: 1px solid var(--border);
+  }
+}
+
+@media (max-width: 576px) {
+  .page-hero {
+    padding: 130px 0 48px;
+  }
+
+  .svc-certs__grid,
+  .svc-growth__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .svc-certs__card,
+  .svc-growth__card {
+    border-left: none !important;
+    padding-left: 0 !important;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 24px;
+  }
+
+  .svc-growth__cta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}

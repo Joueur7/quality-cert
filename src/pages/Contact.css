@@ -1,0 +1,213 @@
+/* ========================================
+   Contact Page — tight, better contrast
+   ======================================== */
+
+.page-hero__subtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  max-width: 460px;
+  line-height: 1.7;
+  margin-top: 10px;
+}
+
+.contact {
+  border-top: 1px solid var(--border);
+}
+
+.contact__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: start;
+}
+
+/* Info Side */
+.contact__info h2 {
+  margin-bottom: 14px;
+}
+
+.contact__info-desc {
+  font-size: 0.92rem;
+  line-height: 1.75;
+  margin-bottom: 28px;
+}
+
+.contact__cal-btn {
+  margin-bottom: 36px;
+}
+
+.contact__details {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact__detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.contact__detail:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.contact__detail svg {
+  color: var(--accent);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.contact__detail-label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-dim);
+  margin-bottom: 1px;
+}
+
+.contact__detail a,
+.contact__detail span:not(.contact__detail-label) {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  transition: var(--transition);
+}
+
+.contact__detail a:hover {
+  color: var(--accent);
+}
+
+/* Form Side — card with better contrast */
+.contact__form-wrapper {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 36px 32px;
+}
+
+.contact__form h3 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 1.3rem;
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.contact__field {
+  margin-bottom: 20px;
+}
+
+.contact__field label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.contact__field label span {
+  font-weight: 400;
+  text-transform: none;
+  color: var(--text-dim);
+  letter-spacing: 0;
+}
+
+.contact__field input,
+.contact__field select,
+.contact__field textarea {
+  width: 100%;
+  padding: 11px 0;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  background: transparent;
+  transition: var(--transition);
+  outline: none;
+  border-radius: 0;
+}
+
+.contact__field input:focus,
+.contact__field select:focus,
+.contact__field textarea:focus {
+  border-bottom-color: var(--accent);
+}
+
+.contact__field input::placeholder,
+.contact__field textarea::placeholder {
+  color: var(--text-dim);
+}
+
+.contact__field select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236e5c62' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 0 center;
+  background-size: 16px;
+  padding-right: 24px;
+}
+
+.contact__field select option {
+  background: #231419;
+  color: var(--text-primary);
+}
+
+.contact__field textarea {
+  resize: vertical;
+  min-height: 72px;
+}
+
+.contact__submit {
+  width: 100%;
+  justify-content: center;
+  margin-top: 8px;
+  padding: 13px 28px;
+}
+
+/* Success */
+.contact__success {
+  text-align: center;
+  padding: 48px 16px;
+}
+
+.contact__success-icon {
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+
+.contact__success h3 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  border: none;
+  padding: 0;
+}
+
+.contact__success p {
+  margin-bottom: 28px;
+  max-width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact__grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .contact__form-wrapper {
+    padding: 28px 22px;
+  }
+}
